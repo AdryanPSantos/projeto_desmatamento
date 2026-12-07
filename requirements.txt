@@ -1,0 +1,7 @@
+# Dependências diretas da etapa 1; Python 3.12.
+# Gere requirements-lock.txt após conferir a instalação.
+jupyterlab==4.6.6
+ipykernel==7.4.0
+pandas==3.1.1
+numpy==2.5.4
+matplotlib==3.11.2

@@ -1,0 +1,11 @@
+{
+  "arquivo": "processados/series_mt_long.csv",
+  "origem": "analises_complementares_RBClima_2026-06-16/resultados/series_mt_long.csv",
+  "sha256": "3a8339b291a8ce292a6710cea076585bb3f2cebb6e082467129cb75d95789b0a",
+  "linhas": 3243,
+  "municipios": 141,
+  "periodo": [
+    2000,
+    2022
+  ]
+}

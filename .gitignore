@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+dados/brutos/*
+!dados/brutos/.gitkeep
+!dados/brutos/README.md
+dados/processados/*.csv
