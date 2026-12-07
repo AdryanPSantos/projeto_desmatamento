@@ -10,8 +10,8 @@ e a interface serão estudadas em etapas posteriores.
 
 ## Equipe
 
-- Integrantes: Adryan Phillip Juvenal dos Santos, Igor Becker Mendes
-- Orientador: Carlo de Musis
+- Integrantes: Igor Becker Mendes, Adryan Phillip Juvenal dos Santos
+- Orientador: Carlo Ralph De Musis
 - Endereço do repositório: https://github.com/AdryanPSantos/projeto_desmatamento
 
 ## Instalação no Windows com venv
@@ -49,7 +49,7 @@ python -m pip freeze | Set-Content -Encoding ascii requirements-lock.txt
 O arquivo gerado registra a configuração daquele sistema. Não deve ser tratado
 como garantia de compatibilidade entre plataformas. O colega que reproduzir a
 mesma configuração pode instalar com `python -m pip install -r requirements-lock.txt`.
-
+ 
 ## Alternativa conda
 
 No prompt conda, dentro da pasta do projeto:
