@@ -130,3 +130,4 @@ docs/checklist_entrega.md. Dúvidas científicas ficam para as próximas etapas.
 - https://git-scm.com/install/windows
 - https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github
 - https://docs.github.com/en/get-started/git-basics/caching-your-github-credentials-in-git
+# projeto_desmatamento
